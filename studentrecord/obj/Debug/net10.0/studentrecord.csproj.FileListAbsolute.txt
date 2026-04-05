@@ -1,0 +1,14 @@
+C:\Users\DELL\Desktop\C# Projects\StudentRecordConsole\studentrecord\bin\Debug\net10.0\studentrecord.exe
+C:\Users\DELL\Desktop\C# Projects\StudentRecordConsole\studentrecord\bin\Debug\net10.0\studentrecord.deps.json
+C:\Users\DELL\Desktop\C# Projects\StudentRecordConsole\studentrecord\bin\Debug\net10.0\studentrecord.runtimeconfig.json
+C:\Users\DELL\Desktop\C# Projects\StudentRecordConsole\studentrecord\bin\Debug\net10.0\studentrecord.dll
+C:\Users\DELL\Desktop\C# Projects\StudentRecordConsole\studentrecord\bin\Debug\net10.0\studentrecord.pdb
+C:\Users\DELL\Desktop\C# Projects\StudentRecordConsole\studentrecord\obj\Debug\net10.0\studentrecord.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\C# Projects\StudentRecordConsole\studentrecord\obj\Debug\net10.0\studentrecord.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\C# Projects\StudentRecordConsole\studentrecord\obj\Debug\net10.0\studentrecord.AssemblyInfo.cs
+C:\Users\DELL\Desktop\C# Projects\StudentRecordConsole\studentrecord\obj\Debug\net10.0\studentrecord.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\C# Projects\StudentRecordConsole\studentrecord\obj\Debug\net10.0\studentrecord.dll
+C:\Users\DELL\Desktop\C# Projects\StudentRecordConsole\studentrecord\obj\Debug\net10.0\refint\studentrecord.dll
+C:\Users\DELL\Desktop\C# Projects\StudentRecordConsole\studentrecord\obj\Debug\net10.0\studentrecord.pdb
+C:\Users\DELL\Desktop\C# Projects\StudentRecordConsole\studentrecord\obj\Debug\net10.0\studentrecord.genruntimeconfig.cache
+C:\Users\DELL\Desktop\C# Projects\StudentRecordConsole\studentrecord\obj\Debug\net10.0\ref\studentrecord.dll
